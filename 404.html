@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Documentation moved</title>
+  <script>
+    const oldPrefix = "/spotify-web-api-kotlin-docs/";
+    const newPrefix = "https://adamint.github.io/spotify-web-api-kotlin/";
+    const suffix = window.location.pathname.startsWith(oldPrefix)
+      ? window.location.pathname.slice(oldPrefix.length)
+      : "";
+    window.location.replace(`${newPrefix}${suffix}${window.location.search}${window.location.hash}`);
+  </script>
+</head>
+<body>
+  <p>The documentation moved to
+    <a href="https://adamint.github.io/spotify-web-api-kotlin/">the current documentation site</a>.
+  </p>
+</body>
+</html>
