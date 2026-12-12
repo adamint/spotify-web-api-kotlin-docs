@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Documentation moved</title>
+  <script>
+    const oldPrefix = "/spotify-web-api-kotlin-docs/";
+    const newPrefix = "https://adamint.github.io/spotify-web-api-kotlin/";
+    // Pages renamed in 5.0.0 that would otherwise 404 on the new site.
+    const renamed = {
+      "spotify-api-kotlin/com.adamratzman.spotify.endpoints.client/-client-library-api/add.html":
+        "spotify-api-kotlin/com.adamratzman.spotify.endpoints.client/-client-library-api/save.html",
+      "spotify-api-kotlin/com.adamratzman.spotify.endpoints.client/-client-show-api/get-show-episodes.html":
+        "spotify-api-kotlin/com.adamratzman.spotify.endpoints.client/-client-show-api/get-show-items.html",
+      "spotify-api-kotlin/com.adamratzman.spotify.endpoints.pub/-show-api/get-show-episodes.html":
+        "spotify-api-kotlin/com.adamratzman.spotify.endpoints.pub/-show-api/get-show-items.html",
+      "spotify-api-kotlin/com.adamratzman.spotify.endpoints.pub/-playlist-api/get-playlist-tracks.html":
+        "spotify-api-kotlin/com.adamratzman.spotify.endpoints.pub/-playlist-api/get-playlist-items.html",
+    };
+    const path = window.location.pathname.startsWith(oldPrefix)
+      ? window.location.pathname.slice(oldPrefix.length)
+      : "";
+    const suffix = renamed[path] ?? path;
+    window.location.replace(`${newPrefix}${suffix}${window.location.search}${window.location.hash}`);
+  </script>
+</head>
+<body>
+  <p>The documentation moved to
+    <a href="https://adamint.github.io/spotify-web-api-kotlin/">the current documentation site</a>.
+  </p>
+</body>
+</html>
